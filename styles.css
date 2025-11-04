@@ -1,0 +1,25 @@
+body {
+    background-color: #5ab8f6;
+    text-align: center;
+}
+
+
+#board {
+    background-color: #9dadbc;
+    width: 800px;
+    height: 600px;
+    border: 10px solid #394856;
+    margin: 0 auto;
+    display: flex;
+    flex-wrap: wrap;
+}
+
+#board img {
+    width: 198px;
+    height: 198px;
+    border: 1px solid #b3608c;
+}
+
+button {
+    margin-top: 1rem;
+}
